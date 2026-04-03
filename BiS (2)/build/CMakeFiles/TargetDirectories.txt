@@ -1,0 +1,3 @@
+/home/zjl/桌面/BIS_new/BiS (2)/build/CMakeFiles/main_project.dir
+/home/zjl/桌面/BIS_new/BiS (2)/build/CMakeFiles/edit_cache.dir
+/home/zjl/桌面/BIS_new/BiS (2)/build/CMakeFiles/rebuild_cache.dir

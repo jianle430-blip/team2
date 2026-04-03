@@ -1,0 +1,5 @@
+Log file created at: 2026/03/28 19:11:22
+Running on machine: zjl-JIGUANG-Series
+Log line format: [IWEF]mmdd hh:mm:ss.uuuuuu threadid file:line] msg
+W0328 19:11:22.845171 27455 MVCameraBase.cpp:99] Device:(name:MV-SUA134GC#0 sn:041031420023)Lost
+W0328 19:11:23.313172 27455 MVCameraBase.cpp:119] Device:(name:MV-SUA134GC#0 sn:041031420023)ReConnected, TolCount:1

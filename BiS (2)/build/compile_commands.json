@@ -1,0 +1,47 @@
+[
+{
+  "directory": "/home/zjl/桌面/BIS_new/BiS (2)/build",
+  "command": "/usr/bin/c++  -I\"/home/zjl/桌面/BIS_new/BiS (2)/include\" -I/opt/MVS/include -isystem /usr/local/include/opencv4 -std=gnu++11 -o CMakeFiles/main_project.dir/src/main2.cpp.o -c \"/home/zjl/桌面/BIS_new/BiS (2)/src/main2.cpp\"",
+  "file": "/home/zjl/桌面/BIS_new/BiS (2)/src/main2.cpp"
+},
+{
+  "directory": "/home/zjl/桌面/BIS_new/BiS (2)/build",
+  "command": "/usr/bin/c++  -I\"/home/zjl/桌面/BIS_new/BiS (2)/include\" -I/opt/MVS/include -isystem /usr/local/include/opencv4 -std=gnu++11 -o CMakeFiles/main_project.dir/src/light.cpp.o -c \"/home/zjl/桌面/BIS_new/BiS (2)/src/light.cpp\"",
+  "file": "/home/zjl/桌面/BIS_new/BiS (2)/src/light.cpp"
+},
+{
+  "directory": "/home/zjl/桌面/BIS_new/BiS (2)/build",
+  "command": "/usr/bin/c++  -I\"/home/zjl/桌面/BIS_new/BiS (2)/include\" -I/opt/MVS/include -isystem /usr/local/include/opencv4 -std=gnu++11 -o CMakeFiles/main_project.dir/src/zjb.cpp.o -c \"/home/zjl/桌面/BIS_new/BiS (2)/src/zjb.cpp\"",
+  "file": "/home/zjl/桌面/BIS_new/BiS (2)/src/zjb.cpp"
+},
+{
+  "directory": "/home/zjl/桌面/BIS_new/BiS (2)/build",
+  "command": "/usr/bin/c++  -I\"/home/zjl/桌面/BIS_new/BiS (2)/include\" -I/opt/MVS/include -isystem /usr/local/include/opencv4 -std=gnu++11 -o CMakeFiles/main_project.dir/src/tiaoshi.cpp.o -c \"/home/zjl/桌面/BIS_new/BiS (2)/src/tiaoshi.cpp\"",
+  "file": "/home/zjl/桌面/BIS_new/BiS (2)/src/tiaoshi.cpp"
+},
+{
+  "directory": "/home/zjl/桌面/BIS_new/BiS (2)/build",
+  "command": "/usr/bin/c++  -I\"/home/zjl/桌面/BIS_new/BiS (2)/include\" -I/opt/MVS/include -isystem /usr/local/include/opencv4 -std=gnu++11 -o CMakeFiles/main_project.dir/src/pnp.cpp.o -c \"/home/zjl/桌面/BIS_new/BiS (2)/src/pnp.cpp\"",
+  "file": "/home/zjl/桌面/BIS_new/BiS (2)/src/pnp.cpp"
+},
+{
+  "directory": "/home/zjl/桌面/BIS_new/BiS (2)/build",
+  "command": "/usr/bin/c++  -I\"/home/zjl/桌面/BIS_new/BiS (2)/include\" -I/opt/MVS/include -isystem /usr/local/include/opencv4 -std=gnu++11 -o CMakeFiles/main_project.dir/src/ck.cpp.o -c \"/home/zjl/桌面/BIS_new/BiS (2)/src/ck.cpp\"",
+  "file": "/home/zjl/桌面/BIS_new/BiS (2)/src/ck.cpp"
+},
+{
+  "directory": "/home/zjl/桌面/BIS_new/BiS (2)/build",
+  "command": "/usr/bin/c++  -I\"/home/zjl/桌面/BIS_new/BiS (2)/include\" -I/opt/MVS/include -isystem /usr/local/include/opencv4 -std=gnu++11 -o CMakeFiles/main_project.dir/src/kalman.cpp.o -c \"/home/zjl/桌面/BIS_new/BiS (2)/src/kalman.cpp\"",
+  "file": "/home/zjl/桌面/BIS_new/BiS (2)/src/kalman.cpp"
+},
+{
+  "directory": "/home/zjl/桌面/BIS_new/BiS (2)/build",
+  "command": "/usr/bin/c++  -I\"/home/zjl/桌面/BIS_new/BiS (2)/include\" -I/opt/MVS/include -isystem /usr/local/include/opencv4 -std=gnu++11 -o CMakeFiles/main_project.dir/src/snow.cpp.o -c \"/home/zjl/桌面/BIS_new/BiS (2)/src/snow.cpp\"",
+  "file": "/home/zjl/桌面/BIS_new/BiS (2)/src/snow.cpp"
+},
+{
+  "directory": "/home/zjl/桌面/BIS_new/BiS (2)/build",
+  "command": "/usr/bin/c++  -I\"/home/zjl/桌面/BIS_new/BiS (2)/include\" -I/opt/MVS/include -isystem /usr/local/include/opencv4 -std=gnu++11 -o CMakeFiles/main_project.dir/src/xjcamera.cpp.o -c \"/home/zjl/桌面/BIS_new/BiS (2)/src/xjcamera.cpp\"",
+  "file": "/home/zjl/桌面/BIS_new/BiS (2)/src/xjcamera.cpp"
+}
+]
