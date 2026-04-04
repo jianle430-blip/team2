@@ -9,12 +9,17 @@ LightBar::LightBar(RotatedRect r)//构造函数，输入一个旋转矩形，计
     length = max(r.size.height,r.size.width);//灯条长度取旋转矩形的较长边
     width  = min(r.size.height,r.size.width);//灯条宽度取旋转矩形的较短边
 
-    angle = r.angle;
+float raw_angle = r.angle;
 
-    if(r.size.width > r.size.height)
-    {
-        angle += 90;//如果旋转矩形的宽度大于高度，说明灯条是水平的，需要将角度加90度来表示竖直的灯条
-    }   
+// 统一为竖直方向角度
+if (r.size.width > r.size.height)
+    raw_angle += 90.0f;
+
+// 归一化到 [-90,90]
+if (raw_angle > 90)  raw_angle -= 180;
+if (raw_angle < -90) raw_angle += 180;
+
+angle = raw_angle;  
 }
 
 vector<LightBar> findLightBars(const Mat mask)//输入一个二值化掩膜，输出一个包含所有灯条信息的vector
@@ -26,7 +31,7 @@ vector<LightBar> findLightBars(const Mat mask)//输入一个二值化掩膜，�
 
     for(auto &c : contours)//遍历每个轮廓，进行灯条筛选
     {
-        if (contourArea(c) < 10) // 增加面积阈值
+        if (contourArea(c) < 5  || contourArea(c) > 5000)// 增加面积阈值
             continue;
 
         RotatedRect rect = minAreaRect(c);
@@ -35,13 +40,13 @@ vector<LightBar> findLightBars(const Mat mask)//输入一个二值化掩膜，�
 
         float ratio = bar.length / bar.width;
 
-        if (ratio < 1.5) // 提高长宽比阈值
+        if (ratio < 1.2 || ratio > 15) // 提高长宽比阈值
             continue;
 
-        if (bar.length < 10) // 提高最小长度
+        if (bar.length < 5) // 提高最小长度
             continue;
 
-        if (abs(bar.angle) > 45) // 缩小角度范围
+        if (abs(bar.angle) > 60) // 缩小角度范围
             continue;
 
         lights.push_back(bar);//就将这个灯条添加到输出的vector中

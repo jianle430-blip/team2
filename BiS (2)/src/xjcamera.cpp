@@ -78,7 +78,7 @@ bool XJCamera::init()
     CameraSetWbMode(hCamera, FALSE);
 
     // 手动RGB增益（R,G,B）
-    CameraSetGain(hCamera, 150, 100, 100);
+    CameraSetGain(hCamera, 110, 100, 100);
 
     // 3️⃣ 固定帧率（减少亮度跳变）
     CameraSetFrameSpeed(hCamera, 2);

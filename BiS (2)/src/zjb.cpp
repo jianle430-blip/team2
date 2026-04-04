@@ -17,30 +17,56 @@
    
 // }
 
-Armor::Armor(LightBar l,LightBar r):left(l),right(r)
+Armor::Armor(LightBar l, LightBar r):left(l), right(r)
 {
-    center = (l.center + r.center) / 2;
+    center = (l.center + r.center) * 0.5f;
 
-    // 获取两个灯条的四个顶点
-    Point2f pts_left[4], pts_right[4];
-    l.rect.points(pts_left);
-    r.rect.points(pts_right);
+    Point2f pl[4], pr[4];
+    l.rect.points(pl);
+    r.rect.points(pr);
+
+    vector<Point2f> all;
+
+    for(int i=0;i<4;i++) all.push_back(pl[i]);
+    for(int i=0;i<4;i++) all.push_back(pr[i]);
+
+    // ===== 按y排序（上→下）=====
+    sort(all.begin(), all.end(),
+        [](const Point2f& a,const Point2f& b)
+        {
+            return a.y < b.y;
+        });
+
+    vector<Point2f> top(all.begin(), all.begin()+4);
+    vector<Point2f> bottom(all.begin()+4, all.end());
+
+    // ===== 上边按x排序 =====
+    sort(top.begin(), top.end(),
+        [](const Point2f& a,const Point2f& b)
+        {
+            return a.x < b.x;
+        });
+
+    // ===== 下边按x排序 =====
+    sort(bottom.begin(), bottom.end(),
+        [](const Point2f& a,const Point2f& b)
+        {
+            return a.x < b.x;
+        });
 
     pts.clear();
 
-    // 根据灯条的y坐标确定上下顶点
-    // 左灯条：取y较小的为上，y较大的为下
-    int left_top = (pts_left[0].y + pts_left[3].y) < (pts_left[1].y + pts_left[2].y) ? 0 : 1;
-    int right_top = (pts_right[0].y + pts_right[3].y) < (pts_right[1].y + pts_right[2].y) ? 0 : 1;
-
     // 左上
-    pts.push_back(pts_left[left_top == 0 ? 0 : 3]);
+    pts.push_back(top[0]);
+
     // 右上
-    pts.push_back(pts_right[right_top == 0 ? 0 : 3]);
+    pts.push_back(top.back());
+
     // 右下
-    pts.push_back(pts_right[right_top == 0 ? 1 : 2]);
+    pts.push_back(bottom.back());
+
     // 左下
-    pts.push_back(pts_left[left_top == 0 ? 1 : 2]);
+    pts.push_back(bottom[0]);
 }
 
 vector<Armor> matchArmor(const vector<LightBar> &lights)//
